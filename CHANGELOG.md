@@ -49,3 +49,13 @@
 - Darp, Meydan ve Çöküş rifflerinin nota/derece, artikülasyon ve usul DNA'sı somutlaştırıldı.
 
 - Blast beat Çöküş Riffi'nden çıkarıldı; frekanslar prodüksiyon aşamasına bırakıldı.
+
+### v0.5 — Orkestrasyon ve Vokal/Prosodi Standardı
+
+- Görev-değişimli orkestrasyon ve negatif alan ilkesi tanımlandı.
+- Gitar, bas, elektro bağlama, zurna ve çift perküsyon sisteminin faz bazlı görev matrisi eklendi.
+- “Gitarın susması da partisyondur” ve zurna için “İşaretle → Yırt → Kaybol” disiplinleri tanımlandı.
+- Vokal dramatik eğrisi Ser-âgâz → Meydan → Hâne → Terennüm → Karar boyunca sabitlendi.
+- 2+2+2+3 / 3+2+2+2 kutularının hece sayacı değil aksan/atak hücresi olduğu hükme bağlandı.
+- Dokuz-heceli dize eşitlemesi reddedildi; doğal Türkçe vurgu ve anlam önceliği tanımlandı.
+- Lyrics teknik blueprint'ten ayrıldı ve ayrı canonical draft protokolü oluşturuldu.
