@@ -199,7 +199,7 @@ TMM orkestrasyonunda temel yasa: **Aynı anda herkes konuşmaz. Müzikal kütle 
 
 **Faz IV — Terennüm:** Ekstrem vokal çekilir. Tek, kuru, yakın ve kırılgan ses; uzun-hava tavrında mikrotonal bükülmeler ve gerçek nefes boşlukları.
 
-**Faz V — Karar:** Kısa ekstrem darbe → toplu/temiz nihai hüküm → Dügâh/A kararında sönümlenen uzun boğaz tınısı.
+**Faz V — Karar:** Vokal kesinlikle yoktur. İnsan vurmayı kesmiştir; Riff-3 ve enstrümantal kütle Dügâh/A kararına çöker. Faz V boyunca vokal TACET — HARD LOCK.
 
 #### 10.2 Türkçe Prosodi Standardı ve Aksan Hücresi Kuralı
 
@@ -219,8 +219,8 @@ Nihai sözler teknik blueprint'e gömülmez. Ayrı canonical çalışma dosyası
 
 1. **Hamaset/silah sözlüğü reddi:** kılıç, kın, pusu, şafak türü jenerik hazır metal imgeleri kullanılmaz.
 2. **Breakdown sloganı reddi:** VUR/KIR/DUR türü jenerik emirler kullanılmaz; kısa ritmik ifadeler anlam taşımalıdır.
-3. **Merkez hook adayı:** “Meydan benim / Ben meydanım” çalışma hook'udur; LOCK değildir ve Council revizyonuna tabidir.
-4. **Nihai hüküm:** Faz V tematik çekirdeği açıklamak yerine damıtmalı; klişe veya slogan olmamalıdır.
+3. **Canonical ontolojik mühür:** Faz IV'ün son sözü “Ben meydanım.”dır — LOCKED.
+4. **Nihai hüküm:** Faz V sözsüzdür. Tematik çözülme yeni bir cümleyle açıklanmaz; insanın vurmayı kesmesi vokal TACET ile icra edilir — HARD LOCK.
 
 ### 12. v0.5 Blueprint Hükmü
 
