@@ -18,6 +18,6 @@
 - [Governance & TR/EN Parity Rules](GOVERNANCE.md)
 - [Changelog](CHANGELOG.md)
 
-**Current development version:** v0.4  
+**Current development version:** v0.5  
 **Status:** OPEN / NOT LOCKED  
 **Language parity:** TR ✓ | EN ✓
