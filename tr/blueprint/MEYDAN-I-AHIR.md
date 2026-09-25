@@ -1,6 +1,6 @@
 # MEYDAN-I ÂHİR — İLK TMM MANİFESTO ESERİ
 
-**TMM v0.4 Kompozisyon Blueprint'i · Durum: Geliştirme Taslağı**
+**TMM v0.5 Kompozisyon Blueprint'i · Durum: Geliştirme Taslağı**
 
 
 
@@ -163,3 +163,65 @@ Bas / İkinci Tezene: Gitar darbelerini kopyalamak yerine boşluklarda A–D çe
 ### 8. v0.4 Blueprint Hükmü
 
 İlk TMM Manifesto Eseri'nin bestecilik çekirdeği dört kilit eksenden oluşur: Makro Form → Makamsal Seyir → Hücresel Usul/Ağırlık → Riff DNA. Enstrüman orkestrasyonu, vokal/prosodi, gerçek eser sözleri ve prodüksiyon tasarımı bu çekirdeğin üzerine kurulacak; çekirdeği sonradan tersine çevirmeyecektir.
+
+
+### 9. Enstrüman Orkestrasyonu ve Görev Değişimi
+
+TMM orkestrasyonunda temel yasa: **Aynı anda herkes konuşmaz. Müzikal kütle enstrüman sayısından değil, görev değişiminden ve negatif alandan doğar.**
+
+| Faz | Ritim Gitarlar | Bas | Elektro Bağlama | Zurna | Türk Perküsyonu | Metal Kit |
+|---|---|---|---|---|---|---|
+| I. Ser-âgâz | 00:50'ye kadar yok; Riff-1 | Dügâh/A dem | Ana motif | Uzak nefes/glissando | Bendir → asma davul | Minimal |
+| II. Meydan | Riff-2 çağrısı; hard cut | Dem + karşı yürüyüş | Riff-2 cevabı | Yırtıp kaybolur | Düm–Tek kökü | Tam 2+2+2+3 |
+| III. Hâne | 3+2+2+2 duvarı | İkinci Tezene | Üst-seyir mutasyonu | Seçici tiz çığlık | Karşı-ağırlık | En yoğun agresyon |
+| IV. Terennüm | Büyük ölçüde susar | A/D dem | Ana solist | Susar | Hafif bendir | Yok/minimal |
+| V. Karar | Riff-3 kütlesi | Dem + glissando | Heterofonik/mikrotonal büküm | Kritik kısa çığlık | Ağır tokmak | Ağır ve seyrek |
+
+**Gitar:** Ana metal kütlesidir; mikrotonal lider değildir. **Susması da bir partisyondur.** Faz II'deki altı sekizlik cevap alanını doldurmaz.
+
+**Bas — Dem / İkinci Tezene:** Sürekli gitar kökünü oktavdan kopyalamak TMM bas ilkesine aykırıdır. Faz I/IV'te dem; Faz III/V'te bağımsız fretless/glissando karşı-hareket taşır.
+
+**Elektro Bağlama:** Etnik süs değil, ikinci bestecilik motorudur: motif kaynağı → Meydan cevabı → üst-seyir mutasyonu → final riffinin heterofonik/mikrotonal bükümü.
+
+**Zurna Disiplini:** **İşaretle → Yırt → Kaybol.** Sürekli fon katmanına dönüşmez.
+
+**Perküsyon Ayrımı:** Türk perküsyonu **ağırlığın geometrisini**, metal kit **ağırlığın fiziksel şiddetini** yönetir; birbirlerini kopyalamazlar.
+
+### 10. Vokal ve Prosodi Mimarisi
+
+#### 10.1 Vokal Dramatik Eğrisi
+
+**Faz I — Ser-âgâz:** Vokal yoktur.
+
+**Faz II — Meydan:** Açık göğüs tınısı + kontrollü grit; scream/brutal henüz yoktur.
+
+**Faz III — Hâne:** **Clean → Grit → Rasp → false-cord destekli Bozkır Scream.** Yükseliş teknik gösteri değil dramatik kırılmadır.
+
+**Faz IV — Terennüm:** Ekstrem vokal çekilir. Tek, kuru, yakın ve kırılgan ses; uzun-hava tavrında mikrotonal bükülmeler ve gerçek nefes boşlukları.
+
+**Faz V — Karar:** Kısa ekstrem darbe → toplu/temiz nihai hüküm → Dügâh/A kararında sönümlenen uzun boğaz tınısı.
+
+#### 10.2 Türkçe Prosodi Standardı ve Aksan Hücresi Kuralı
+
+**Hücre İlkesi:** 2+2+2+3 ve 3+2+2+2 kutuları **hece sayacı değil, aksan/atak hücreleridir**. Üç veya daha fazla heceli bir kelime bir [2] hücresinde başlayıp hücre sınırını aşabilir.
+
+Kelimenin doğal Türkçe ana vurgusu ve fonetik atağı darp/ağırlık noktasıyla işlevsel ilişki kurmalıdır. Telaffuz ölçüye uydurulmak için deforme edilemez.
+
+**Hece–Ölçü Eşitlemesi Yasağı:** 9/8 TMM eserinde sözleri otomatik dokuz-heceli dizelere dönüştürmek yasaktır. Hücresel aksan mimarisi mekanik hece simetrisinden üstündür.
+
+**Fonetik Entegrasyon:** K/T/Ç/P atakları sert darplarla; S/Ş sürtünmeleri boşluk/rezonansla; A/O/U açık ünlüleri Bozkır vokali uzamalarıyla ilişkilendirilebilir. Bu bir kelime-avlama reçetesi değildir: **önce anlam ve doğal Türkçe, sonra prosodik optimizasyon.**
+
+### 11. Lirik Çalışma Protokolü
+
+Nihai sözler teknik blueprint'e gömülmez. Ayrı canonical çalışma dosyası: **MEYDAN-I-AHIR_LYRICS.md**.
+
+**Tematik çekirdek:** *Son meydanda karşında kimse kalmaz; dövüştüğün yüz senindir.*
+
+1. **Hamaset/silah sözlüğü reddi:** kılıç, kın, pusu, şafak türü jenerik hazır metal imgeleri kullanılmaz.
+2. **Breakdown sloganı reddi:** VUR/KIR/DUR türü jenerik emirler kullanılmaz; kısa ritmik ifadeler anlam taşımalıdır.
+3. **Merkez hook adayı:** “Meydan benim / Ben meydanım” çalışma hook'udur; LOCK değildir ve Council revizyonuna tabidir.
+4. **Nihai hüküm:** Faz V tematik çekirdeği açıklamak yerine damıtmalı; klişe veya slogan olmamalıdır.
+
+### 12. v0.5 Blueprint Hükmü
+
+v0.4'ün dört bestecilik ekseni korunur. v0.5 bunların üzerine **Görev-Değişimli Orkestrasyon → Vokal Dramatik Eğrisi → Aksan-Hücresi Prosodisi** katmanlarını ekler. Lyrics ayrı canonical draft olarak geliştirilir; söz revizyonu teknik blueprint'i sessizce değiştiremez.
