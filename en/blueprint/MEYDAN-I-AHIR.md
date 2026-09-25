@@ -1,6 +1,6 @@
 # MEYDAN-I ÂHİR — FIRST TMM MANIFESTO WORK
 
-**TMM v0.4 Composition Blueprint · Development Draft**
+**TMM v0.5 Composition Blueprint · Development Draft**
 
 ## 1. Blueprint Identity
 
@@ -117,3 +117,65 @@ Blast beat is excluded. The mass of the collapse is preserved through heavy darp
 ## 8. v0.4 Blueprint Rule
 
 The compositional core of the First TMM Manifesto Work consists of four locked axes: **Macro Form → Makam Seyir → Cellular Usul/Weight → Riff DNA.** Instrument orchestration, vocal/prosody, final lyrics and production design will be built on this core and must not silently reverse it.
+
+
+## 9. Instrument Orchestration and Role Switching
+
+Core law: **Not everyone speaks at once. Musical mass comes from role switching and negative space, not instrument count.**
+
+| Phase | Rhythm Guitars | Bass | Electric Bağlama | Zurna | Turkish Percussion | Metal Kit |
+|---|---|---|---|---|---|---|
+| I. Ser-âgâz | absent until 00:50; Riff-1 | Dügâh/A dem | seed motif | distant breath/glissando | bendir → asma davul | minimal |
+| II. Meydan | Riff-2 call; hard cut | dem + counter-motion | Riff-2 response | tears and disappears | Düm–Tek root | full 2+2+2+3 |
+| III. Hâne | 3+2+2+2 wall | Second Tezene | upper-seyir mutation | selective high cry | counter-weight | peak aggression |
+| IV. Terennüm | mostly silent | A/D dem | principal solo voice | silent | light bendir | absent/minimal |
+| V. Karar | Riff-3 mass | dem + glissando | heterophonic/microtonal bend | brief critical cry | heavy mallet | heavy and sparse |
+
+**Guitar:** principal metal mass, not microtonal leader. **Silence is part of the guitar score.**
+
+**Bass — Dem / Second Tezene:** permanently shadowing the guitar root violates the TMM bass principle. Dem dominates Phases I/IV; independent fretless/glissando counter-motion dominates gaps in III/V.
+
+**Electric Bağlama:** not ethnic decoration but a second compositional engine: motif source → Meydan response → upper-seyir mutation → heterophonic/microtonal bending of the final riff.
+
+**Zurna Discipline:** **Mark → Tear → Disappear.** It must not become continuous wallpaper.
+
+**Percussion Separation:** Turkish percussion governs **the geometry of weight**; the metal kit governs **the physical force of weight**. They do not duplicate one another.
+
+## 10. Vocal and Prosody Architecture
+
+### 10.1 Vocal Dramatic Curve
+
+**Phase I — Ser-âgâz:** no vocal.
+
+**Phase II — Meydan:** open chest tone + controlled grit; no scream/brutal yet.
+
+**Phase III — Hâne:** **Clean → Grit → Rasp → false-cord-supported Bozkır Scream.** Escalation is dramatic, not technical exhibition.
+
+**Phase IV — Terennüm:** extreme vocal withdraws. One dry, close, fragile voice with uzun-hava-derived microtonal bends and genuine breathing space.
+
+**Phase V — Karar:** short extreme strike → collective/clean final statement → long throat-coloured decay on Dügâh/A.
+
+### 10.2 Turkish Prosody Standard and Accent-Cell Rule
+
+**Cell Principle:** 2+2+2+3 and 3+2+2+2 boxes are **accent/attack cells, not syllable counters**. A three-or-more-syllable word may begin in a [2] cell and cross its boundary.
+
+Natural Turkish stress and phonetic attack must form a functional relationship with darp/weight points. Pronunciation must never be deformed merely to fit metre.
+
+**Ban on Syllable–Metre Equivalence:** a 9/8 TMM work must not automatically be written as nine-syllable lines. Cellular accent architecture outranks mechanical syllabic symmetry.
+
+**Phonetic Integration:** K/T/Ç/P attacks may align with hard strikes; S/Ş friction with void/resonance; open vowels A/O/U with extended Bozkır vocal. This is not a word-hunting formula: **meaning and natural Turkish first; prosodic optimisation second.**
+
+## 11. Lyric Development Protocol
+
+Final lyrics are not embedded in the technical blueprint. Separate canonical working file: **MEYDAN-I-AHIR_LYRICS.md**.
+
+**Thematic core:** *At the final meydan, no one remains opposite you; the face you fight is your own.*
+
+1. **Reject generic heroic/weapon vocabulary:** sword/scabbard/ambush/dawn-type ready-made metal imagery is excluded.
+2. **Reject breakdown slogans:** generic commands such as HIT/BREAK/STOP are excluded; short rhythmic language must still carry meaning.
+3. **Central hook candidate:** “Meydan benim / Ben meydanım” remains a working hook, not LOCKED, and is subject to Council revision.
+4. **Final statement:** Phase V must distil rather than explain the thematic core; it must not become cliché or slogan.
+
+## 12. v0.5 Blueprint Rule
+
+The four v0.4 compositional axes remain intact. v0.5 adds **Role-Switching Orchestration → Vocal Dramatic Curve → Accent-Cell Prosody**. Lyrics develop as a separate canonical draft and may not silently alter the technical blueprint.
