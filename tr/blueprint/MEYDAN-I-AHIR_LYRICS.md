@@ -1,36 +1,90 @@
 # MEYDAN-I ÂHİR — LYRICS
 
-**Canonical Lyric Draft · WORKING / NOT LOCKED**
+**Eser:** *Meydan-ı Âhir*  
+**Tür / Kod:** TMM (Türk Metal Müziği) — Kurucu Manifesto Eseri No: 1  
+**Belge:** Canonical Lyrics  
+**Sürüm:** v1.0 — LOCKED  
+**Söz Yazarı:** Nazmi Uzunov  
+**Telif:** © Nazmi Uzunov. Tüm hakları saklıdır.
+
+> Bu dosya eserin tek canonical lirik kaynağıdır. Performance/prosodi koordinatları ayrı production score'da tutulur. Bu metindeki sözler açık LOCK açılmadan değiştirilemez.
 
 ## Tematik Çekirdek
 
 *Son meydanda karşında kimse kalmaz; dövüştüğün yüz senindir.*
 
-## Yazım Kuralları
+Bu cümle eserin yaratıcı çekirdeğidir; şarkı sözü olarak seslendirilmez.
+
+## Lirik Hükümler
 
 - Anlam ve doğal Türkçe, kafiye ve mekanik simetriden önce gelir.
-- 2+2+2+3 / 3+2+2+2 hücreleri hece sayacı değil aksan/atak hücreleridir.
+- 2+2+2+3 / 3+2+2+2 hücreleri hece sayacı değil, aksan/atak hücreleridir.
+- Kelimelerin doğal Türkçe telaffuzu metrik grid uğruna bozulamaz.
 - Kılıç/kın/pusu/şafak türü hazır hamaset ve fiziksel-silah sözlüğü kullanılmaz.
 - VUR/KIR/DUR türü jenerik breakdown sloganları kullanılmaz.
-- “Meydan benim / Ben meydanım” yalnızca hook adayıdır; LOCK değildir.
-- Nihai hüküm temayı açıklamaz; damıtır.
+- Açıklayıcı/didaktik final reddedilir; anlam dramatik akıştan doğar.
+- Faz V kesinlikle sözsüzdür.
+- Toplam canonical lirik gövde: **13 dize**.
 
-## Faz I — Ser-âgâz
+## FAZ I — SER-ÂGÂZ
 
 **Söz yok.**
 
-## Faz II — Meydan
+## FAZ II — MEYDAN
 
-_WORKING DRAFT — Council revizyonu bekliyor._
+Nereye bassam yer değişti.  
+Adım attım — altı boşluk.  
+Bir iz vardı, üstüne bastım.  
+Döndü dolaştı, önüme çıktı.  
+Bir nefes duydum — sustum.  
+O da sustu.
 
-## Faz III — Hâne
+## FAZ III — HÂNE
 
-_WORKING DRAFT — Council revizyonu bekliyor._
+Elimi kaldırdım — karşıda bir el.  
+Vurdum — göğsümde patladı.  
+Adını sordum — cevap bende.  
+Uzaklaştım — önüme geldim.
 
-## Faz IV — Terennüm
+## FAZ IV — TERENNÜM
 
-_WORKING DRAFT — Council revizyonu bekliyor._
+Yoruldum.  
+Adımı unuttum.  
+Ben meydanım.
 
-## Faz V — Karar / Çöküş
+## FAZ V — KARAR / ÇÖKÜŞ
 
-_WORKING DRAFT — Council revizyonu bekliyor._
+**Söz yok.**
+
+İnsan vurmayı kesmiştir. Faz V boyunca vokal **TACET** kalır. Bu açıklama production yönlendirmesidir; lyric değildir ve seslendirilmez.
+
+## CANONICAL LYRIC BODY
+
+Nereye bassam yer değişti.  
+Adım attım — altı boşluk.  
+Bir iz vardı, üstüne bastım.  
+Döndü dolaştı, önüme çıktı.  
+Bir nefes duydum — sustum.  
+O da sustu.
+
+Elimi kaldırdım — karşıda bir el.  
+Vurdum — göğsümde patladı.  
+Adını sordum — cevap bende.  
+Uzaklaştım — önüme geldim.
+
+Yoruldum.  
+Adımı unuttum.  
+Ben meydanım.
+
+---
+
+## LOCK RECORD
+
+- **Faz I:** instrumental / no lyrics — LOCKED
+- **Faz II:** 6 lines — LOCKED
+- **Faz III:** 4 lines — LOCKED
+- **Faz IV:** 3 lines — LOCKED
+- **Faz V:** instrumental / vocal tacet — HARD LOCK
+- **Total sung lines:** 13 — VERIFIED
+- **Attribution:** Nazmi Uzunov — LOCKED
+- **Status:** CANONICAL / LOCKED
