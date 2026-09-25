@@ -138,3 +138,133 @@ Saba is not reduced to generic “tritone metal”. Its characteristic pitch rel
 ### 7. Riff Grammar Rule
 Usul determines the riff's body in time; makam its direction and tension map; dem/vertical voicing its gravity; metal articulation its physical attack. The TMM riff is born where all four transform one another.
 
+## ARTICLE VI — INSTRUMENTATION AND ROLES
+
+Metal Backbone — electric guitar, bass, modern metal drums: weight, riff, groove, physical attack.
+
+Turkish Strings — electric bağlama, divan sazı, cura, tar, ud, lavta: riff, ostinato, şelpe, tremolo, counter-melody.
+
+Attack Winds — zurna, sipsi, gırnata/clarinet: scream, lead, microtonal attack.
+
+Dark Winds — mey, kaval, ney: atmosphere, lament, tension.
+
+Lament Strings — kabak kemane, violin: drone, friction, lament, counter-melody.
+
+Resonance Layer — kanun, tanbur: tremolo, drone, fragility, tension.
+
+Turkish Percussion — asma davul, bendir, tef, darbuka, kaşık: usul, aksak groove, organic strike.
+
+### 1. Bass Guitar — Dem and Second Tezene
+TMM bass is not merely the guitar's root-note shadow. In **Dem / Pedal Anchor** behaviour, bass sustains the karar or a temporary centre while guitar, bağlama and voice move around it. As **Second Tezene**, bass becomes an independent rhythmic-melodic countervoice in the gaps of usul. Fretless or microtonal bass may carry glissando and makam pitch approaches in the low register. Microtonality is functional seyir, not decoration.
+
+### 2. Golden Rule
+Not every Turkish instrument belongs in every piece. TMM is not an Anatolian instrument catalogue. A few strong characters with genuine compositional duties are preferable to superficial abundance.
+
+## ARTICLE VII — VOCAL MANIFESTO
+
+### 1. Anatolian / Bozlak Line
+Chest-resonant, open and powerful singing that may crack or carry grit, drawing on the dramatic ascent of uzun hava and bozlak.
+
+### 2. Metal Line
+Clean, grit, rasp, false-cord, scream, growl and brutal techniques.
+
+### 3. Makam Extreme Transition
+A potential TMM signature is makam clean tone → grit → scream. Extreme vocals need not be continuous; contrast increases impact.
+
+### 4. TMM Bozkır Scream
+An aesthetic category combining the break, lamenting cry, portamento and resonance behaviour of bozlak/uzun-hava expression with modern metal vocal colours. It is not a single physiological technique prescription.
+
+## ARTICLE VIII — TURKISH LANGUAGE, PHONETICS AND LYRIC ARCHITECTURE
+
+Turkish is TMM's natural primary language, but the genre is not closed to other languages.
+
+### 1. Syllable–Riff Relationship
+Turkish hard consonants, open vowels, syllabic rhythm and natural word stress should actively inform riff writing. Lyrics must not be pasted onto a finished riff. **Syllable → accent → riff → drums** must be considered together.
+
+Within aksak metre, natural word stress must not be distorted merely to fill the bar. Forced rhyme, artificial epic diction, meaningless mythological accumulation, clichéd “ancient” imagery and mechanical/symmetrical AI-slop are contrary to the TMM lyric standard.
+
+### 2. Turkish Phonetic Percussion
+Turkish does not only carry meaning; it is also percussive material. Hard attacks such as K, T, Ç and P and fricatives such as S and Ş may be consciously aligned with snare, chug, cymbal choke and usul accents. G and Ğ are not forced into the same phonetic class; their actual behaviour within the word governs treatment.
+
+## ARTICLE IX — COMPOSITIONAL ARCHITECTURE
+
+TMM is not bound to standard verse–chorus form. Verse–chorus may be used but is not mandatory.
+
+### 1. Open Form Principle
+Natural trajectories include:
+- Lament → Tension → Explosion
+- Ritual → Riff → Chorus → Aksak Breakdown → Lament
+- Acoustic Makam → Metal Transformation → Climax
+- Motif → Mutation → Collapse → Rebirth
+
+### 2. Motif Memory
+A short motif introduced by bağlama may later return as guitar riff, zurna cry, vocal melody or collective final theme. This creates compositional memory.
+
+### 3. Meydan / Karar Form
+**Ser-âgâz / Entrance:** seed of makam, usul or motif.  
+**Meydan:** confrontation between metal backbone and Turkish instruments; call–response, riff conflict and motif growth.  
+**Hâne / Transformation:** motif shifts in pitch, density, instrument or usul relationship; the centre of gravity moves.  
+**Terennüm / Breath:** optional non-lexical, instrumental or rhythmic breathing space.  
+**Karar / Collapse:** return to the makam's final gravitational field, melodically, rhythmically and physically.
+
+These terms are TMM functional reinterpretations, not claims of literal reproduction of historical forms.
+
+## ARTICLE X — ORGANIC FEROCITY AND PRODUCTION
+
+### 1. Rejection of Digital Sterility
+Over-quantised recordings stripped of physical traces are not the default aesthetic. String friction, pick attack, bow noise, breath, reed noise, skin resonance and controlled timing deviation may remain. Organic does not mean badly recorded; production must remain powerful, detailed and physical.
+
+### 2. Frequency Architecture
+Turkish instruments are not buried behind guitars. Each principal voice receives spectral space; the guitar–bağlama–zurna midrange triangle is a critical TMM mix problem.
+
+### 3. Effect Freedom
+Traditional instruments need not remain acoustically “pure”. Overdrive on kabak kemane, delay/wah on electric bağlama and wide reverb on mey are legitimate TMM production tools.
+
+### 4. Dynamic Contrast
+TMM is not permanent maximum loudness. Silence → breath → organic tension → metal explosion is a core dynamic device.
+
+## ARTICLE XI — WHAT TMM REJECTS
+
+The following do not by themselves create TMM:
+- adding random bağlama to a metal track;
+- putting ney in the intro;
+- using Phrygian Dominant and declaring the piece “Turkish”;
+- placing a zurna sample in the background;
+- adding a few darbuka hits to a standard metal groove;
+- treating generic “Middle Eastern” sample packs as Turkish music;
+- filling one track with every traditional instrument;
+- imitating microtonality with random detuning.
+
+**In TMM, integration must not merely be audible; it must change the composition.**
+
+## ARTICLE XII — FREEDOM AND SUB-BRANCHES
+
+This constitution defines genetic code, not a formula. TMM Heavy, Progressive, Doom, Thrash, Death, Black, Alternative and future branches may develop. Their common ground is TMM's musical DNA, not a fixed BPM or guitar tone.
+
+## ARTICLE XIII — TMM IDENTITY TEST
+
+1. If the Turkish-musical layers are removed, does essentially the same piece remain? **Yes → TMM integration is weak.**
+2. If the metal layer is removed, does only a heavy arrangement of traditional music remain? **Yes → TMM integration is weak.**
+3. Have makam, usul/rhythm, Turkish instrumentation and metal riff changed how one another are written? **Yes → TMM's central objective has been achieved.**
+
+In TMM, two worlds do not merely play together. They transform one another.
+
+## ARTICLE XIV — THE FIRST TMM MANIFESTO WORK
+
+The first official TMM piece must function as a founding manifesto capable of displaying the genre's characteristic DNA within one work.
+
+Makam centre: Hicaz character.  
+Primary rhythmic signature: 9/8—not a mechanical grid, but a TMM centre of gravity.  
+9/8 darp core: the principal 2+2+2+3 aksak sway may be countered by 3+2+2+2. Düm/Tek is not frozen into a folkloric pattern; it is orchestrated across riff, bass and drums. The objective is not to count nine eighth notes but to bend the physical centre of gravity through the position of the long cell.  
+Metal backbone: twin guitars + bass + modern metal drums.  
+Turkish backbone: electric bağlama + zurna + asma davul/bendir.  
+Vocal: powerful Turkish clean/grit + controlled extreme vocal.  
+Riff: direct transformation of usul and makam into metal riff.  
+Percussion: interlocking dialogue between metal kit and Turkish percussion.  
+Production: modern, heavy, wide; preserving organic physical traces.  
+Form: open to motif transformation and Meydan/Karar architecture.  
+Finale: reinterpretation of the opening motif by the complete TMM ensemble.
+
+## SOUND MANIFESTO
+
+**Turkish Metal Music does not place Turkish music inside metal; it reconstructs metal itself through the makam, usul, limping weight, cry and physical timbres of Turkish music.**
