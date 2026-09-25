@@ -19,4 +19,5 @@
 - [Changelog](CHANGELOG.md)
 
 **Current development version:** v0.4  
-**Status:** OPEN / NOT LOCKED
+**Status:** OPEN / NOT LOCKED  
+**Language parity:** TR ✓ | EN ✓
